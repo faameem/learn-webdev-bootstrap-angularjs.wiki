@@ -1,0 +1,32 @@
+
+=myFunction=
+
+#+BEGIN_QUOTE
+This is my quote block. Quote something nice here, otherwise there is no point in quoting.
+#+END_QUOTE
+
+[[https://github.com]]
+
+[[https://github.com][GitHub]]
+
+
+#+BEGIN_EXAMPLE
+ This is my code block. 
+#+END_EXAMPLE
+
+not a quote
+
+/ this is emphasis italics
+* this is emphasis bold
+
+table with no header
+
+|one|two|three|
+|four|five|six|
+
+table with header
+
+|one|two|three|
+|---+---+-----|
+|four|five|six|
+|seven|eight|nine|
